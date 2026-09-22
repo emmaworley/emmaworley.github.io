@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <style type="text/css">
+            body {
+                font-family: sans-serif;
+                line-height: 125%;
+                margin: 0 auto;
+                max-width: 8.5in;
+
+            }
+
+            .flex-ltr {
+                display: flex;
+            }
+
+            .name {
+                color: rgb(68, 114, 196);
+                flex-grow: 1;
+            }
+
+            .info {
+                text-align: right;
+            }
+
+            ul {
+                list-style-type: circle;
+                margin-top: 0;
+                padding-top: 0;
+            }
+
+            .job-title {
+                text-indent: 2.5em;
+                margin-bottom: 0;
+                padding-bottom: 0;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flex-ltr">
+            <br/>
+            <h1 class="name">Emma Worley</h1>
+            <span class="info">
+                <a href="mailto:emma@emma.gg">emma@emma.gg</a><br/>
+                (510) 423-3651
+            </span>
+        </div>
+        <p>
+            <i>Education</i>
+            <ul>
+                <li><b>UC Berkeley</b> Class of 2018.<br/>B.S. in EECS, minor in Japanese</li>
+            </ul>
+        </p>
+        <p>
+            <i>Experience</i>
+            <p class="job-title"><b>Netflix</b> May 2023 &mdash; <i>present</i></p>
+            <ul>
+                <li>Built a hyper-efficient firewall to mitigate the world's largest observed DDoS attacks.</li>
+                <li>Identified and fixed critical TLS termination bugs at the cloud edge.</li>
+                <li>Designed and implemented a new virtual addressing scheme to enable communication between greenfield Kuberetes deployments and legacy services.</li>
+                <li>Successfully mentored a new college grad from hiring to their first promotion.</li>
+            </ul>
+            <p class="job-title"><b>Color</b> May 2022 &mdash; February 2023</p>
+            <ul>
+                <li>Built full stack account recovery functionality.</li>
+                <li>Re-architected Color's faxing vendor integration to support self-serve share-to-provider functionality.</li>
+                <li>Upgraded Color's lab management system to modern versions of Node.js and React.</li>
+            </ul>
+
+            <p class="job-title"><b>Yelp</b> February 2021 &mdash; April 2022</p>
+            <ul>
+                <li>Mitigated emergent P0 incidents involving Yelp's previous React server-side-rendering architecture.</li>
+                <li><a href="https://engineeringblog.yelp.com/2022/02/server-side-rendering-at-scale.html">Successfully re-architected Yelp's approach to server-side-rendering.</a></li>
+            </ul>
+
+            <p class="job-title"><b>Dropbox</b> January 2020 &mdash; January 2021</p>
+            <ul>
+                <li>Added codegen functionality to Dropbox's public and private API edges to support additional API types.</li>
+                <li>Proposed a network-level rate limiting system for all internal microservices.</li>
+                <li>Modernized the public C# SDK from .NET Framework to .NET Core.</li>
+            </ul>
+
+            <p class="job-title"><b>Yelp</b> August 2018 &mdash; December 2019</p>
+            <ul>
+                <li>Built developer tools to support sandboxed microservice environments.</li>
+                <li>Added VCR record-replay functionality to multi-service test sandboxes, dramatically improving run-time.</li>
+                <li>Added test run-time and flake rate metric collection to nearly 200 services.</li>
+            </ul>
+
+            <p class="job-title"><b>Prior experience available upon inquiry.</b></p>
+        </p>
+        <p>
+            <i>Other Involvements</i>
+            <p class="job-title"><b>Open Source Contributions</b></p>
+            <ul>
+                <li>Developed tools to <a href="https://github.com/emmaworley/cdj3k-root">root CDJ DJ players</a>, and worked with AlphaTheta to responsibly disclose additional vulnerabilities.</li>
+                <li>Contributed an <a href="https://github.com/FFmpeg/FFmpeg/blob/b2b543c079241a63692245c26c743328385dfff6/libavcodec/dxvenc.c#L3">encoder for the DXV codec</a> to ffmpeg.</li>
+            </ul>
+            <p class="job-title"><b>FIRST Robotics Competition Teams 5499 and 5419</b> February 2015 &mdash; January 2022</p>
+            <ul>
+                <li>Taught Berkeley High School students the basics of C++ and robotic control systems.</li>
+            </ul>
+        </p>
+    </body>
+</html>
